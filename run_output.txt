@@ -1,5 +1,5 @@
 === Запуск 1: з кореня проєкту ===
-D:\first_project\student_grades>python main.py
+$ python main.py
 Попередження: рядок 5 — некоректне число.
 Попередження: рядок 7 — некоректне число.
 Попередження: рядок 9 — оцінка має бути від 1 до 12.
@@ -10,8 +10,7 @@ D:\first_project\student_grades>python main.py
 Найвища оцінка: 12
 
 === Запуск 2: з батьківської папки ===
-D:\first_project\student_grades>cd ..
-D:\first_project>python student_grades/main.py
+$ python student_grades/main.py
 Попередження: рядок 5 — некоректне число.
 Попередження: рядок 7 — некоректне число.
 Попередження: рядок 9 — оцінка має бути від 1 до 12.
@@ -22,6 +21,5 @@ D:\first_project>python student_grades/main.py
 Найвища оцінка: 12
 
 === Запуск 3: файл даних перейменовано ===
-D:\first_project>cd student_grades
-D:\first_project\student_grades>python main.py
+$ python main.py
 Помилка: файл data/grades.csv не знайдено.

@@ -1,1 +1,3 @@
-# Зовнішніх бібліотек немає.
+streamlit
+pandas
+pytest
