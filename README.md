@@ -41,4 +41,4 @@ python -m pytest -v > test_output.txt
 
 ## Онлайн-версія
 
-Посилання буде додано після публікації у Streamlit Community Cloud.
+https://studentgrades-6q4hgtrmhqrewhngrkzpxk.streamlit.app/
